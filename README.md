@@ -1,7 +1,9 @@
 ![👋 ](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
 <div align="center">
   
-# 👋 Hi, I’m @BunnyBlueprints
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=bunnyblueprints&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F160794716%3Fu%3D37374b9a618ee8d2229a8f6d39d1cf604e5f905d%26v%3D4" alt="bunnyblueprints hero visual" />
+</p>
 
  👀 Passionate about **creative and functional programming**.  
  🌱 A **Full-Stack Developer** exploring modern web technologies.  
@@ -12,10 +14,7 @@
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikas-singh10/) 
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/https://stackoverflow.com/users/26382932/vikas)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/Vikas_Singh50)
-[![LeetCode](https://img.shields.io/badge/LeetCode-black.svg?logo=LeetCode&logoColor=yellow)](https://leetcode.com/u/VikasSingh30/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikassingh-dev/) 
 
 
 # 💻 Tech Stack:
