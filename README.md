@@ -25,7 +25,7 @@
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/2106b723-16cb-4b99-ab54-945ed3ad7712" alt="Warrior Animation" width="320" height="569" />
+      <img src="https://github.com/user-attachments/assets/2106b723-16cb-4b99-ab54-945ed3ad7712" alt="Warrior Animation" width="320" height="500" />
     </td>
     <td align="center" valign="top">
       <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" width="100%" />
