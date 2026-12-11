@@ -33,8 +33,6 @@
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false" alt="GitHub Streak" width="100%" />
       <br/>
       <img src="https://www.gitskins.com/api/section/stack?username=bunnyblueprints&theme=github-dark&mode=dark" alt="Top Languages" width="100%" />
-      <br/>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=BunnyBlueprints&theme=github-dark&hide_border=true&hide_title=true&height=80" alt="Contribution Activity" width="100%" />
     </td>
   </tr>
 </table>
