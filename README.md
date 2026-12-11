@@ -22,17 +22,17 @@
 
 ## 📊 GitHub Stats
 
-<table align="center">
+<table align="center" cellspacing="0" cellpadding="0">
   <tr>
-    <td width="28%" align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/2106b723-16cb-4b99-ab54-945ed3ad7712" alt="Warrior Animation" width="220" />
+    <td align="center" valign="top">
+      <img src="https://github.com/user-attachments/assets/2106b723-16cb-4b99-ab54-945ed3ad7712" alt="Warrior Animation" width="320" height="569" />
     </td>
-    <td width="72%" align="center" valign="middle">
-      <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" width="100%" />
+    <td align="center" valign="top">
+      <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" height="190" />
       <br/>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false" alt="GitHub Streak" width="100%" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false" alt="GitHub Streak" height="189" />
       <br/>
-      <img src="https://www.gitskins.com/api/section/stack?username=bunnyblueprints&theme=github-dark&mode=dark" alt="Top Languages" width="100%" />
+      <img src="https://www.gitskins.com/api/section/stack?username=bunnyblueprints&theme=github-dark&mode=dark" alt="Top Languages" height="190" />
     </td>
   </tr>
 </table>
