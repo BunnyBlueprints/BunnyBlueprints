@@ -30,7 +30,7 @@
     <td align="center" valign="top">
       <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" width="100%" />
       <br/>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false" alt="GitHub Streak" width="100%" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false&card_height=80" alt="GitHub Streak" width="100%" />
       <br/>
       <img src="https://www.gitskins.com/api/section/stack?username=bunnyblueprints&theme=github-dark&mode=dark" alt="Top Languages" width="100%" />
     </td>
