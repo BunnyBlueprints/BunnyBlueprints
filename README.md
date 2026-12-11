@@ -24,10 +24,10 @@
 
 <table align="center">
   <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+    <td width="28%" align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/2106b723-16cb-4b99-ab54-945ed3ad7712" alt="Warrior Animation" width="220" />
     </td>
-    <td width="50%" align="center" valign="middle">
+    <td width="72%" align="center" valign="middle">
       <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" width="100%" />
       <br/>
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false" alt="GitHub Streak" width="100%" />
