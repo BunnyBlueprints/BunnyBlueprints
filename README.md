@@ -42,7 +42,16 @@
 ![](https://github-profile-trophy.vercel.app/?username=BunnyBlueprints&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+<table align="center" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="75%" align="center" valign="middle">
+      <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Developer Animation" width="100%" />
+    </td>
+    <td width="25%" align="center" valign="middle">
+      <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=radical" alt="Random Dev Quote" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=BunnyBlueprints&limit=5&theme=dark&combine_all_yearly_contributions=true)
