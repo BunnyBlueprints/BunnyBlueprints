@@ -24,13 +24,13 @@
 
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="top">
-      <img src="https://github.com/user-attachments/assets/c3fd7e8b-931d-4563-8ada-5eecbe641ce7" alt="Coder Demo" width="320" height="500" />
+    <td align="center" valign="top" width="30%">
+      <img src="https://github.com/user-attachments/assets/c3fd7e8b-931d-4563-8ada-5eecbe641ce7" alt="Coder Demo" width="100%" />
     </td>
-    <td align="center" valign="top">
+    <td align="center" valign="top" width="70%">
       <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" width="100%" />
       <br/>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false&card_height=100" alt="GitHub Streak" width="100%" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false&card_height=150" alt="GitHub Streak" width="100%" />
       <br/>
       <img src="https://www.gitskins.com/api/section/stack?username=bunnyblueprints&theme=github-dark&mode=dark" alt="Top Languages" width="100%" />
     </td>
