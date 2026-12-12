@@ -31,17 +31,6 @@
     <td width="60%" align="center" valign="middle">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=BunnyBlueprints&theme=dark&hide_border=false&card_height=240" alt="GitHub Streak" width="100%" />
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://www.gitskins.com/api/section/stats?username=bunnyblueprints&theme=github-dark&mode=dark" alt="GitHub Stats" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://www.gitskins.com/api/section/stack?username=bunnyblueprints&theme=github-dark&mode=dark" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
 </table>
 
 
