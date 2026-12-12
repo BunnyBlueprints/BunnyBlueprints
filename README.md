@@ -1,4 +1,4 @@
-
+<p align="center">
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4f8f21e1-188f-49ef-9ede-18d049498a1c" alt="Profile Banner" width="100%" />
 </p>
