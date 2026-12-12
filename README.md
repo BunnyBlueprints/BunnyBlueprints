@@ -49,11 +49,22 @@
   </tr>
 </table>
 
+
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BunnyBlueprints&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+<table align="center" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="70%" align="center" valign="middle">
+      <img src="https://github-contributor-stats.vercel.app/api?username=BunnyBlueprints&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" width="100%" />
+    </td>
+    <td width="30%" align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/ab26bc71-3bd1-49a0-9042-3906b7d7bd82" alt="Cat Animation" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=TheQuiteBunny&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=BunnyBlueprints&label=Peaked&color=12&icon=5&pretty=true)](https://visitcount.itsvg.in)
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/cad6f688-0eed-4611-ad4b-e01099c05aaf" alt="Found me" width="100%" />
