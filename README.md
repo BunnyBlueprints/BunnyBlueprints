@@ -33,6 +33,10 @@
     </td>
 </table>
 
+## 🏆 GitHub Trophies
+
+![](https://github-trophies.vercel.app/?username=BunnyBlueprints&theme=dark&no-frame=true&no-bg=true&margin-w=4)
+
 ### ✍️ Random Dev Quote
 <table align="center" cellspacing="0" cellpadding="0">
   <tr>
